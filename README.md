@@ -1,5 +1,11 @@
 # The World in One Picture — 5 December 2026
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/ruirui120/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/ruirui120/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/news-image-20261205)'s "Sum up 5 December's world news in one image" bounty, $100 in USDC.
+
 A single 1024x1024 collage summing up Saturday 5 December 2026 in six verified
 stories, each drawn as its own panel with a short headline and its source.
 
